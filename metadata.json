@@ -1,0 +1,6 @@
+{
+  "name": "JetBot 3D — Mô phỏng Robot AI",
+  "description": "Ứng dụng web 3D tương tác mô phỏng cấu tạo phần cứng, các chức năng AI cơ bản và điều khiển di chuyển robot JetBot cho môn học CMU lớp 10A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
